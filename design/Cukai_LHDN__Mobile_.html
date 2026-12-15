@@ -1,0 +1,375 @@
+<!DOCTYPE html><html class="dark" lang="ms"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>CakeKaching! — Cukai LHDN</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "slate-surface": "#1e293b",
+          "on-error-container": "#ffdad6",
+          "inverse-primary": "#0060ac",
+          "surface": "#0b1326",
+          "background": "#0b1326",
+          "on-background": "#dae2fd",
+          "on-tertiary-fixed": "#261a00",
+          "surface-bright": "#31394d",
+          "error": "#ffb4ab",
+          "tertiary-fixed-dim": "#f9bd22",
+          "inverse-on-surface": "#283044",
+          "crisp-white": "#f8fafc",
+          "surface-container-highest": "#2d3449",
+          "on-primary-container": "#003a6b",
+          "tertiary-container": "#ce9a00",
+          "on-tertiary-fixed-variant": "#5c4300",
+          "steel-blue": "#4a6fa5",
+          "primary-fixed": "#d4e3ff",
+          "slate-border": "#334155",
+          "surface-container-lowest": "#060e20",
+          "surface-container-low": "#131b2e",
+          "surface-variant": "#2d3449",
+          "tertiary-fixed": "#ffdf9f",
+          "on-primary": "#00315d",
+          "on-secondary-container": "#00452e",
+          "outline-variant": "#414751",
+          "tertiary": "#f9bd22",
+          "secondary-fixed-dim": "#45dfa4",
+          "on-primary-fixed": "#001c39",
+          "primary": "#a4c9ff",
+          "secondary-container": "#00bd85",
+          "on-error": "#690005",
+          "surface-tint": "#a4c9ff",
+          "on-secondary": "#003825",
+          "error-container": "#93000a",
+          "primary-container": "#60a5fa",
+          "on-secondary-fixed-variant": "#005137",
+          "secondary": "#45dfa4",
+          "inverse-surface": "#dae2fd",
+          "on-tertiary": "#402d00",
+          "on-secondary-fixed": "#002114",
+          "secondary-fixed": "#68fcbf",
+          "on-surface": "#dae2fd",
+          "on-primary-fixed-variant": "#004883",
+          "on-surface-variant": "#c1c7d3",
+          "primary-fixed-dim": "#a4c9ff",
+          "muted-slate": "#cbd5e1",
+          "surface-container-high": "#222a3d",
+          "on-tertiary-container": "#4a3500",
+          "surface-dim": "#0b1326",
+          "outline": "#8b919d",
+          "surface-container": "#171f33"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "gutter-lg": "1.5rem",
+          "gutter": "1rem",
+          "space-md": "1rem",
+          "space-xs": "0.25rem",
+          "margin-lg": "2rem",
+          "margin": "1rem",
+          "space-lg": "1.5rem",
+          "space-xl": "2rem"
+        },
+        "fontFamily": {
+          "body-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "label-md": [
+            "Inter"
+          ],
+          "display-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-md": [
+            "Plus Jakarta Sans"
+          ],
+          "label-lg": [
+            "Inter"
+          ],
+          "display-lg-mobile": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg": [
+            "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "24px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg-mobile": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "headline-lg": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen pb-24"><div aria-hidden="true" class="fixed left-1 top-1/2 -translate-y-1/2 z-40 w-1 h-12 rounded-full bg-outline-variant/40 pointer-events-none"></div>
+<!-- TopAppBar -->
+<header class="sticky top-0 z-40 w-full bg-surface-container-low border-b border-outline-variant/40">
+<div class="flex justify-between items-center w-full px-4 md:px-8 max-w-7xl mx-auto h-14">
+<div class="flex items-center gap-2.5"><button aria-label="Kembali ke Laporan" class="inline-flex items-center gap-1 pr-2 py-1 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high active:scale-95 transition-all duration-200" onclick="history.back()" type="button"><span class="material-symbols-outlined text-[20px]" data-icon="arrow_back">arrow_back</span><span class="font-label-md text-label-md">Kembali</span></button>
+<img src="https://lh3.googleusercontent.com/aida/ALJJyrAk4exEskmNMyuPOcRg4R_vaZBlkHJ4qHgv-vPc3Bk91baAhwurYI1ODbZpgtKxfmnOqVBs4BtnMyFkX2gfDQ1s-MxAzyocYWwS640GyYk2mMkcUtdqRr8UUCL7tKPllXHGAIt8R5tcGL1Zje8E_EveRIXrE-L-V8uyGeNZ5l2ciNGmo1Cnwgkb2btgiXYwxaVbzkvfVk26BXsJA1w6MeGPBSbf8Mr0YeUh5hSVRZck" alt="CakeKaching! Logo" class="w-8 h-8 rounded-lg object-cover shrink-0">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">CakeKaching!</span>
+</div>
+<button aria-label="Notifikasi" class="relative p-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200" type="button">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-md mx-auto px-4 pt-5 space-y-5">
+<!-- Page Header -->
+<section class="space-y-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Cukai LHDN</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Persediaan e-Filing Borang BE • Tahun Taksiran 2026</p>
+</section>
+<!-- 1. Kad Ringkasan PCB & Status Cukai -->
+<section class="bg-surface-container rounded-xl p-5 border border-outline-variant/40 space-y-4">
+<div class="flex items-start justify-between gap-3">
+<div class="space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">Jumlah Potongan PCB (2026)</p>
+<p class="font-display-lg-mobile text-display-lg-mobile text-on-surface tabular-nums">RM 10,200.00</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">RM 850.00 × 12 bulan</p>
+</div>
+<div class="w-10 h-10 rounded-xl bg-secondary/15 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="receipt_long">receipt_long</span>
+</div>
+</div>
+<div class="pt-3 border-t border-outline-variant/40 flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-surface-variant">Anggaran Cukai Sebenar</span>
+<span class="font-headline-sm text-headline-sm text-on-surface tabular-nums">RM 8,950.00</span>
+</div>
+<!-- Lencana Status Hijau Sage -->
+<div class="bg-secondary/15 border border-secondary/30 rounded-xl p-3.5 flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary shrink-0 mt-0.5" data-icon="check_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div class="space-y-0.5">
+<p class="font-label-lg text-label-lg text-secondary tabular-nums">Anggaran Lebihan Bayaran: +RM 1,250.00</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">layak tuntut semula daripada LHDN</p>
+</div>
+</div>
+</section>
+<!-- 2. Butang Tindakan Utama -->
+<section>
+<button class="w-full bg-primary-container hover:bg-primary text-on-primary-container font-label-lg text-label-lg py-3.5 px-4 rounded-xl flex items-center justify-center gap-2 active:scale-95 transition-all duration-200" id="exportBtn" onclick="handleExport()" type="button">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+<span id="exportBtnText">Eksport Ringkasan e-Filing (PDF/CSV)</span>
+</button>
+</section>
+<!-- 3. Seksyen "Penjejak Pelepasan Cukai" -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Penjejak Pelepasan Cukai</h2>
+<span class="font-label-md text-label-md text-primary bg-primary/15 px-2.5 py-1 rounded-full">4 daripada 5 kategori direkodkan</span>
+</div>
+<div class="space-y-3">
+<!-- a) Gaya Hidup -->
+<div class="bg-surface-container rounded-xl p-4 border border-outline-variant/40 space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div class="space-y-0.5">
+<h3 class="font-label-lg text-label-lg text-on-surface">Gaya Hidup (Buku, Internet, Gajet)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">RM 2,150 / RM 2,500 <span class="text-on-surface-variant/80">(86% penuh)</span></p>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary/15 text-secondary shrink-0">6 Resit Disimpan</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 86%"></div>
+</div>
+</div>
+<!-- b) KWSP & Insurans Nyawa -->
+<div class="bg-surface-container rounded-xl p-4 border border-outline-variant/40 space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div class="space-y-0.5">
+<h3 class="font-label-lg text-label-lg text-on-surface">KWSP &amp; Insurans Nyawa</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">RM 7,000 / RM 7,000 <span class="text-on-surface-variant/80">(100% Had Maksimum)</span></p>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-secondary/15 text-secondary shrink-0">Auto-Sync Slip Gaji</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<!-- c) Perubatan & Pergigian -->
+<div class="bg-surface-container rounded-xl p-4 border border-outline-variant/40 space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div class="space-y-0.5">
+<h3 class="font-label-lg text-label-lg text-on-surface">Perubatan &amp; Pergigian</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">RM 850 / RM 10,000 <span class="text-on-surface-variant/80">(8.5%)</span></p>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-tertiary/15 text-tertiary shrink-0">2 Resit • Perlu Semakan</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-tertiary-container rounded-full" style="width: 8.5%"></div>
+</div>
+</div>
+<!-- d) SSPN -->
+<div class="bg-surface-container rounded-xl p-4 border border-outline-variant/40 space-y-3">
+<div class="flex items-start justify-between gap-2">
+<div class="space-y-0.5">
+<h3 class="font-label-lg text-label-lg text-on-surface">SSPN (Simpanan Pendidikan)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant tabular-nums">RM 1,200 / RM 8,000 <span class="text-on-surface-variant/80">(15%)</span></p>
+</div>
+<span class="inline-flex items-center px-2.5 py-1 rounded-full font-label-sm text-label-sm bg-surface-container-high text-on-surface-variant shrink-0">1 Resit Disimpan</span>
+</div>
+<div class="w-full h-2 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 15%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Kad Tip AI RinggitAI -->
+<section class="bg-surface-container rounded-xl p-4 border border-outline-variant/40 border-l-4 border-l-primary-container flex items-start gap-3">
+<div class="w-9 h-9 rounded-xl bg-primary/15 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="space-y-1">
+<p class="font-body-md text-body-md text-on-surface">
+<span class="font-label-lg text-primary">Tip Pelepasan Cukai AI:</span> Anda masih ada baki RM 350 untuk pelepasan Gaya Hidup sebelum 31 Disember 2026.
+        </p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-surface-container-low border-t border-outline-variant/40">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span class="font-label-sm text-label-sm mt-0.5">Chat AI</span>
+</a>
+<a aria-current="page" class="flex flex-col items-center justify-center bg-primary/15 text-primary rounded-xl px-3 py-1.5 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="bar_chart">bar_chart</span>
+<span class="font-label-sm text-label-sm mt-0.5">Laporan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="savings">savings</span>
+<span class="font-label-sm text-label-sm mt-0.5">Simpanan</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-3 py-1.5 hover:bg-surface-container-high hover:text-on-surface active:scale-95 transition-all duration-200 rounded-xl" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm mt-0.5">Akaun</span>
+</a>
+</nav>
+<script>
+    function handleExport() {
+      const btnText = document.getElementById('exportBtnText');
+      const original = btnText.textContent;
+      btnText.textContent = 'Menjana Ringkasan e-Filing...';
+      setTimeout(() => {
+        btnText.textContent = 'Ringkasan Berjaya Dieksport';
+        setTimeout(() => {
+          btnText.textContent = original;
+        }, 2000);
+      }, 800);
+    }
+  </script>
+
+
+
+
+</body></html>

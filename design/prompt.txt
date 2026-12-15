@@ -1,0 +1,43 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Splash & Onboarding (CakeKaching!) — Initial Screen
+2. Cukai LHDN (Mobile)
+3. Laporan (Analisis Hujung Bulan)
+4. Akaun (Tetapan Gaji & Auto-Sync)
+5. Simpanan (Pelan Masa Depan)
+6. Chat AI (Skrin Utama)
+
+### Navigation Flow
+- Splash & Onboarding (CakeKaching!):
+  - Element (xpath: `//button[@id='cta-start']`) → Chat AI (Skrin Utama) (push transition)
+  - Element (xpath: `//button[.//span[contains(text(), 'Google')]]`) → Chat AI (Skrin Utama) (push transition)
+  - Element (xpath: `//button[.//span[contains(text(), 'Apple')]]`) → Chat AI (Skrin Utama) (push transition)
+  - Element (xpath: `//a[contains(@href, '#login')]`) → Chat AI (Skrin Utama) (push transition)
+- Simpanan (Pelan Masa Depan):
+  - Element (xpath: `//nav//a[contains(., 'Chat AI')]`) → Chat AI (Skrin Utama) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Laporan')]`) → Laporan (Analisis Hujung Bulan) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Akaun')]`) → Akaun (Tetapan Gaji & Auto-Sync) (none transition)
+- Laporan (Analisis Hujung Bulan):
+  - Element (xpath: `//button[.//span[contains(text(), 'Tanya AI Cara Jimat')]]`) → Chat AI (Skrin Utama) (push transition)
+  - Element (xpath: `//nav//a[contains(., 'Chat AI')]`) → Chat AI (Skrin Utama) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Simpanan')]`) → Simpanan (Pelan Masa Depan) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Akaun')]`) → Akaun (Tetapan Gaji & Auto-Sync) (none transition)
+- Akaun (Tetapan Gaji & Auto-Sync):
+  - Element (xpath: `//nav//a[contains(., 'Chat AI')]`) → Chat AI (Skrin Utama) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Laporan')]`) → Laporan (Analisis Hujung Bulan) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Simpanan')]`) → Simpanan (Pelan Masa Depan) (none transition)
+- Chat AI (Skrin Utama):
+  - Element (xpath: `//nav//a[contains(., 'Laporan')]`) → Laporan (Analisis Hujung Bulan) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Simpanan')]`) → Simpanan (Pelan Masa Depan) (none transition)
+  - Element (xpath: `//nav//a[contains(., 'Akaun')]`) → Akaun (Tetapan Gaji & Auto-Sync) (none transition)
+- Cukai LHDN (Mobile):
+  - Element (xpath: `//button[@aria-label='Kembali ke Laporan']`) → Laporan (Analisis Hujung Bulan) (push_back transition)
+  - Element (xpath: `//nav//a[.//span[contains(text(), 'Chat AI')]]`) → Chat AI (Skrin Utama) (none transition)
+  - Element (xpath: `//nav//a[.//span[contains(text(), 'Laporan')]]`) → Laporan (Analisis Hujung Bulan) (none transition)
+  - Element (xpath: `//nav//a[.//span[contains(text(), 'Simpanan')]]`) → Simpanan (Pelan Masa Depan) (none transition)
+  - Element (xpath: `//nav//a[.//span[contains(text(), 'Akaun')]]`) → Akaun (Tetapan Gaji & Auto-Sync) (none transition)
+
+Make sure the screen are connected as defined in the navigation flow.
