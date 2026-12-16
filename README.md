@@ -43,12 +43,29 @@
 
 ---
 
-## 🚀 Cara Menjalankan Projek (Untuk Pembangun)
+## 📲 Muat Turun & Akses Aplikasi (Android APK)
 
+Repositori ini dilengkapi dengan **GitHub Actions** (`.github/workflows/build-apk.yml`) yang akan membina fail pemasangan **Android APK** secara automatik setiap kali kod dikemas kini ke `main` / `master`:
+
+1. Buka tab **Releases** di bahagian kanan halaman repositori GitHub ini (atau gunakan pautan terus di bawah selepas menggantikan `<USERNAME>/<REPO>` dengan nama repo anda):
+   - 👉 **[Muat Turun CakeKaching-debug.apk (Releases Terkini)](https://github.com/<USERNAME>/<REPO>/releases/latest/download/CakeKaching-debug.apk)**
+2. Muat turun fail `CakeKaching-debug.apk` ke telefon Android anda dan pasang *(benarkan "Install unknown apps" jika diminta)*.
+3. **Nota untuk GitHub:** Jika anda baru sahaja *push* kod buat kali pertama, pastikan **Workflow permissions** di **Settings → Actions → General** ditetapkan kepada **Read and write permissions** supaya GitHub boleh menerbitkan fail APK ke **Releases** secara automatik.
+
+---
+
+## 🚀 Cara Menjalankan atau Memindahkan Projek
+
+### Pilihan A: Import ke Akaun Google AI Studio Lain
+1. Log masuk ke Google AI Studio menggunakan akaun Google peribadi anda.
+2. Pilih **Import from GitHub** dan pilih repositori ini untuk melancarkan pratonton emulator.
+
+### Pilihan B: Jalankan Secara Tempatan di Android Studio
 1. Klon repositori ini ke komputer anda:
    ```bash
-   git clone <URL-REPO-ANDA>
+   git clone https://github.com/<USERNAME>/<REPO>.git
    ```
 2. Buka projek menggunakan **Android Studio**.
 3. Pastikan konfigurasi SDK Android dan sambungan projek telah disegerakkan melalui **Gradle**.
 4. Tekan **Run** untuk melancarkan aplikasi pada emulator atau peranti Android.
+
