@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">CakeKaching!</string>
+    <string name="app_tagline">Kewangan Bijak, Hidup Tenang.</string>
+    <string name="chat_input_hint">Taip belanja atau soalan (cth: Grab RM 15)...</string>
+    <string name="notifications_title">Notifikasi Kewangan</string>
+    <string name="close_button">Tutup</string>
+    <string name="back_to_report_desc">Kembali ke Laporan</string>
+    <string name="login_welcome_title">Selamat Kembali</string>
+    <string name="login_welcome_subtitle">Masuk ke profil tempatan CakeKaching! anda.</string>
+    <string name="login_primary_cta">Log Masuk</string>
+    <string name="login_security_notice">Semua data kewangan disimpan secara peribadi di dalam peranti anda.</string>
+    <string name="login_back_desc">Kembali</string>
+    <string name="login_skip_short">Langkau</string>
+    <string name="login_skip_full">Langkau Log Masuk — Guna Terus</string>
+    <string name="onboarding_my_account">Akaun Saya</string>
+    <string name="onboarding_go_main_short">Skrin Utama</string>
 </resources>
